@@ -29,7 +29,7 @@ pip install -r requirements.txt
 
 ## Hyperparameters
 
-All six CIFAR-LT settings use ResNet-32 (teacher and student), 200 epochs, SGD (momentum 0.9, lr 0.1, weight decay 2e-4, 5 warmup epochs, lr decay x0.1 at epochs 160 and 180), batch size 64, seed 42, and `alpha = 0.99347748571098`, `b_min = 0.3`.
+All six CIFAR-LT settings use ResNet-32 (teacher and student), 200 epochs, SGD (momentum 0.9, lr 0.1, weight decay 2e-4, 5 warmup epochs, lr decay x0.1 at epochs 160 and 180), batch size 64, seed 42, and `alpha = 0.99`, `b_min = 0.3`.
 
 | Setting | $\lambda_{\mathrm{KD}}$ | $\lambda_{\mathrm{low}}$ | $\gamma$ | $t$ | $K$ | $\widehat{\tau}$ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
