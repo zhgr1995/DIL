@@ -1,6 +1,6 @@
 {
   "shared": {
-    "alpha": 0.99347748571098,
+    "alpha": 0.99,
     "b_min": 0.3,
     "lower_weight": 0.55,
     "interval_scale": 1.0,

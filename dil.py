@@ -11,7 +11,7 @@ from calibration import (CALIBRATION_SCHEMA, QUALITY_FEATURES, class_balanced_we
 
 class DILLoss(torch.nn.Module):
     def __init__(self, counts, calibration, table, pair_bias, *, k=5,
-                 alpha=0.99347748571098, kd_weight=1., interval_weight=.3,
+                 alpha=0.99, kd_weight=1., interval_weight=.3,
                  kd_temperature=4., prior_tau=None, z_thr=1.5, b_min=.3,
                  interval_scale=1., lower_weight=.55, uncertainty_delta=.4,
                  mask=True, bound=True, plain_ce=False, sync_prior_alpha=None):

@@ -131,7 +131,7 @@ def quality_metrics(q, y, weights, rows):
 
 
 @torch.no_grad()
-def fit_relation_calibration(logits, labels, counts, k=5, alpha=.99347748571098, teacher_prior=None,
+def fit_relation_calibration(logits, labels, counts, k=5, alpha=0.99, teacher_prior=None,
                              sample_ids=None, seed=42, folds=5, l2=.01):
     """按图像划分验证折，拟合并固定关系质量模型。"""
     counts = torch.as_tensor(counts, dtype=torch.float64)
